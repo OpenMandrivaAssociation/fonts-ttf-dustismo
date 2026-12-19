@@ -1,7 +1,7 @@
 Summary:	A small collection of Truetype fonts (GPL)
 Name:		fonts-ttf-dustismo
 Version:	2.0
-Release:	13
+Release:	14
 
 Source0:	Dustismo.tgz
 Source1:	Abogada_loco.zip
